@@ -97,9 +97,11 @@ agents-md-generator/
 
 ## Contributing
 
-Contributions are welcome! To add new templates:
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
-1. Edit `src/data/templates.ts`
+To add new templates:
+
+1. Edit the appropriate file in `src/data/` (javascript.ts, python.ts, etc.)
 2. Add your template following the existing structure
 3. Include relevant sections: `setup`, `testing`, `codeStyle`, `buildDeploy`, or `custom`
 4. Submit a pull request

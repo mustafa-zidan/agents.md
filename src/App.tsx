@@ -83,7 +83,7 @@ function App() {
               AGENTS.md
             </a>{' '}
             |{' '}
-            <a href="https://github.com/mustafa0x/agents-md-generator" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/mustafa-zidan/agents.md" target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
           </p>
